@@ -1,0 +1,6 @@
+name,title,company,location,company_funded,published_recent_paper,keywords
+Alice Brown,Director of Toxicology,BioNova,Boston,True,True,"Drug-Induced Liver Injury"
+John Smith,Senior Scientist,HealthGen,Texas,False,False,"Cell Culture"
+Meera Patel,Head of Preclinical Safety,TheraX,Cambridge,True,True,"3D in vitro models"
+Daniel Lee,Junior Scientist,StartBio,Remote,False,False,"Biology"
+Sophia Müller,VP Safety Assessment,BioCore,Basel,True,True,"Hepatic toxicity"
